@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:gravity="center"
+    android:background="#F05B5B">
+
+    <!-- Título en la parte superior -->
+    <TextView
+        android:id="@+id/txtTituloRamo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sección"
+        android:textSize="30sp"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:layout_marginBottom="30dp"
+        android:gravity="center" />
+
+    <!-- Botón: Registrar Asistencia -->
+    <Button
+        android:id="@+id/btnRegistrarAsistencia"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Registrar Asistencia"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#4C1F1F"
+        android:padding="12dp"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Botón: Modificar Asistencia -->
+    <Button
+        android:id="@+id/btnModificarAsistencia"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Modificar Asistencia"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#4C1F1F"
+        android:padding="12dp"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Botón: Ver Estadísticas -->
+    <Button
+        android:id="@+id/btnVerEstadisticas"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ver Estadísticas"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#4C1F1F"
+        android:padding="12dp"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Botón: Exportar CSV -->
+    <Button
+        android:id="@+id/btnExportar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Exportar CSV"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#4C1F1F"
+        android:padding="12dp"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Botón: Borrar Curso -->
+    <Button
+        android:id="@+id/btnBorrarCurso"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Borrar Curso"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#FF0000"
+        android:padding="12dp"
+        android:layout_marginBottom="20dp" />
+
+</LinearLayout>
